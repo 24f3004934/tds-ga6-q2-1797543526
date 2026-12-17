@@ -1,1 +1,3 @@
-# tds-ga6-q2-1797543526
+# TDS 2026 Sep GA6 - Question 2: The chart without a CSV
+
+Automated agent solution to fetch the chart, extract values, and submit to GitHub.
